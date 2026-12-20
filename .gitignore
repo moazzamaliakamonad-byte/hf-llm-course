@@ -1,0 +1,16 @@
+# Jupyter / Colab / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Training outputs and model weights
+results/
+logs/
+test-trainer/
+checkpoints/
+*.bin
+*.safetensors
+*.pt
+*.pth
